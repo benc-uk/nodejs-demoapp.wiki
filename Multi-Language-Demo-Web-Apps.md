@@ -55,6 +55,6 @@ Features added on top of the standard template:
 - The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
 - The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
 
-![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
+![](https://user-images.githubusercontent.com/14982936/29657856-e82f4440-88b0-11e7-8575-dbbdf3edede5.png)
 ### Project https://github.com/benc-uk/dotnet-demoapp  
 ### CI/CD: https://github.com/benc-uk/dotnet-demoapp/actions
