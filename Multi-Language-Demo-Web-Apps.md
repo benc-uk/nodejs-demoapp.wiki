@@ -13,8 +13,8 @@ Example deployment scenarios
 
 ### Contents
 - [Node.js](#node.js-demo-app)
-- [Vue.js & Go](#nodejs-demo-app)
-- [.NET Core](#nodejs-demo-app)
+- [Vue.js & Go](#vuejs--go-demo-app)
+- [.NET Core](#net-core-asp-web-app)
 ---
 
 # Node.js Demo App
@@ -45,7 +45,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 
 ---
 
-## .NET Core ASP web app
+# .NET Core ASP Demo App
 
 Based on the standard .NET Core 2.0 template (`dotnet new`), but further modified and jazzed up a little. The app was  updated to use Razor Pages rather than MVC, which fits the simple demo app use case better.
 
