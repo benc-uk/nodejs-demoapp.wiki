@@ -1,3 +1,21 @@
+# Contents
+This a set of demo apps, all of which are aimed at for deployment to Azure and Docker containers. These are designed for demos and hands on lab exercises, to be used with Azure and DevOps CI & CD scenarios, where you need "something" to deploy and push through the pipeline.  
+
+Most of the apps are small simple web applications but they are designed for ease of deployment, showcasing use of open source in Azure and running within containers, rather than complete rigid examples of a fully functioning architecture.  
+
+Example deployment scenarios
+- Run locally 
+- Run as Docker container
+- Run in Kubernetes
+- Run in Azure App Service
+- Run in Azure Web App for Containers 
+- Run in Azure Container Instance
+
+### Contents
+[NodeJS Demo App](w)
+
+---
+
 # NodeJS Demo App
 This is a simple Node.js web app using the Express framework and EJS templates. It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as auto scaling in Azure, Application Insights monitoring and use of Azure AD for authentication
 
