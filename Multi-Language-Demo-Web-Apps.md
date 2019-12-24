@@ -9,8 +9,8 @@ The app has five basic pages accessed from the top navigation menu, three of whi
  - **LOGIN** - When configured with details of an app registered in Azure AD  (id and secret) user login button will be enabled.
 
 ![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png)
-* Project https://github.com/benc-uk/nodejs-demoapp  
-* CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
+### Project https://github.com/benc-uk/nodejs-demoapp  
+### CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
 
 ---
 
@@ -21,7 +21,17 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 - The Go component is a vanilla Go HTTP server using [gopsutils](https://github.com/shirou/gopsutil) for monitoring metrics, and [Mux](https://github.com/gorilla/mux) for routing
 
 ![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
-* Project https://github.com/benc-uk/vuego-demoapp  
-* CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
+### Project https://github.com/benc-uk/vuego-demoapp  
+### CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
 
 ---
+
+## .NET Core ASP web app
+
+Based on the standard .NET Core 2.0 template (`dotnet new`), but further modified and jazzed up a little. The app was  updated to use Razor Pages rather than MVC, which fits the simple demo app use case better.
+
+Features added on top of the standard template:
+- The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
+- The *'Stress'* page will generate CPU load, useful for testing/demoing autoscaling.
+- The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
+- The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
