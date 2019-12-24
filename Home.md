@@ -1,10 +1,27 @@
 # NodeJS Demo App
-![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png?s=100)
+This is a simple Node.js web app using the Express framework and EJS templates. It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as auto scaling in Azure, Application Insights monitoring and use of Azure AD for authentication
+
+The app has five basic pages accessed from the top navigation menu, three of which are only lit up when certain configuration variables are set (see 'Optional Features' below):
+ - **INFO** - Will show some system & runtime information, and will also display if the app is running from within a Docker container and Kubernetes.  
+ - **TOOLS** - Some tools useful in demos, such a forcing CPU load (for autoscale demos), and error pages for use with App Insights
+ - **WEATHER** - Gets the location of the client page (with HTML5 Geolocation). The resulting location is used to fetch a weather forecast from the [Dark Sky](http://darksky.net) weather API
+ - **TODO** - This is a small todo/task-list app which uses MongoDB as a database.
+ - **LOGIN** - When configured with details of an app registered in Azure AD  (id and secret) user login button will be enabled.
+
+![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png)
 * Project https://github.com/benc-uk/nodejs-demoapp  
 * CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
 
+---
 
 # Vue.js & Go Demo App
-![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png?s=100)
+This is a simple web application with a Go server/backend and a Vue.js SPA (Single Page Application) frontend. Designed for running in Azure & containers for demos. 
+
+- The SPA component was created using the Vue CLI and uses [Bootstrap-Vue](https://bootstrap-vue.js.org/) and [Font Awesome](https://fontawesome.com/). In addition [Gauge.js](http://bernii.github.io/gauge.js/) is used for the dials in the monitoring view
+- The Go component is a vanilla Go HTTP server using [gopsutils](https://github.com/shirou/gopsutil) for monitoring metrics, and [Mux](https://github.com/gorilla/mux) for routing
+
+![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
 * Project https://github.com/benc-uk/vuego-demoapp  
 * CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
+
+---
