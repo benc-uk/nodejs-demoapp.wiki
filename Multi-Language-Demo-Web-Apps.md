@@ -101,5 +101,5 @@ Features added on top of the standard template:
 
 ![](https://user-images.githubusercontent.com/14982936/71443390-87cd0680-2702-11ea-857c-63d34a6e1306.png)
 ### Project https://github.com/benc-uk/java-demoapp  
-### Docker: `docker run -p 8000:8000 bencuk/java-demoapp:latest`
+### Docker: `docker run -p 8080:8080 bencuk/java-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/java-demoapp/actions
