@@ -1,7 +1,7 @@
 # Contents
 This a set of demo apps, all of which are aimed at for deployment to Azure and Docker containers. These are designed for demos and hands on lab exercises, to be used with Azure and DevOps CI & CD scenarios, where you need "something" to deploy and push through the pipeline.  
 
-Most of the apps are small simple web applications but they are designed for ease of deployment, showcasing use of open source in Azure and running within containers, rather than complete rigid examples of a fully functioning architecture.  
+The apps are all small, simple standalone web applications but they are designed for ease of deployment, showcasing use of open source in Azure and running within containers, rather than complete rigid examples of a fully functioning architecture. 
 
 Example deployment scenarios
 - Run locally 
@@ -41,7 +41,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 - The Go component is a vanilla Go HTTP server using [gopsutils](https://github.com/shirou/gopsutil) for monitoring metrics, and [Mux](https://github.com/gorilla/mux) for routing
 
 ![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
-### Project https://github.com/benc-uk/vuego-demoapp  
+### Docker image: `docker run -p 5000:5000 bencuk/vuego-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
 
 ---
@@ -49,6 +49,26 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 # .NET Core ASP Demo App
 
 Based on the standard .NET Core 2.0 template (`dotnet new`), but further modified and jazzed up a little. The app was  updated to use Razor Pages rather than MVC, which fits the simple demo app use case better.
+
+Features added on top of the standard template:
+- The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
+- The *'Stress'* page will generate CPU load, useful for testing/demoing autoscaling.
+- The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
+- The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
+
+![](https://user-images.githubusercontent.com/14982936/29657856-e82f4440-88b0-11e7-8575-dbbdf3edede5.png)
+### Project: https://github.com/benc-uk/dotnet-demoapp  
+### Docker image: bencuk/dotnet-demoapp:latest
+### CI/CD: https://github.com/benc-uk/dotnet-demoapp/actions
+
+---
+
+# Python Flask Demo App
+
+This is a simple Python Flask web application designed for demos, to be used with Azure and DevOps scenarios. The app provides system information and a realtime monitoring screen with dials showing CPU, memory, IO and process information.
+
+The app can be run directly via Python or as a container (Dockerfile provided).
+Python 3.6+ is required and has been tested on Windows and Linux (Ubuntu 18.04)
 
 Features added on top of the standard template:
 - The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
