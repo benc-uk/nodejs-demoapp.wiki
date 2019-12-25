@@ -99,7 +99,7 @@ Features added on top of the standard template:
 - The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
 - The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
 
-![](https://user-images.githubusercontent.com/14982936/30533171-db17fccc-9c4f-11e7-8862-eb8c148fedea.png)
+![](https://user-images.githubusercontent.com/14982936/71443390-87cd0680-2702-11ea-857c-63d34a6e1306.png)
 ### Project https://github.com/benc-uk/java-demoapp  
 ### Docker: `docker run -p 8000:8000 bencuk/java-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/java-demoapp/actions
