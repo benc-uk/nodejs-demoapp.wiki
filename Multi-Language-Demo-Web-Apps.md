@@ -12,9 +12,11 @@ Example deployment scenarios
 - Run in Azure Container Instance
 
 ### List Of Apps
-- [Node.js](#node.js-demo-app)
+- [Node.js Express](#node.js-demo-app)
 - [Vue.js & Go](#vuejs--go-demo-app)
 - [.NET Core](#net-core-asp-demo-app)
+- [Python Flask](#python-flask-demo-app)
+- [Java SpringBoot](#java-springboot-demo-app)
 
 ---
 
@@ -30,7 +32,7 @@ The app has five basic pages accessed from the top navigation menu, three of whi
 
 ![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png)
 ### Project https://github.com/benc-uk/nodejs-demoapp  
-### Docker: `docker run -p 4000:4000 bencuk/vuego-demoapp:latest`
+### Docker: `docker run -p 3000:3000 bencuk/nodejs-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
 
 ---
@@ -80,5 +82,24 @@ Features added on top of the standard template:
 
 ![](https://user-images.githubusercontent.com/14982936/30533171-db17fccc-9c4f-11e7-8862-eb8c148fedea.png)
 ### Project https://github.com/benc-uk/python-demoapp  
-### Docker: `docker run -p 8000:8000 bencuk/python-demoapp:latest`
+### Docker: `docker run -p 5000:5000 bencuk/python-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/python-demoapp/actions
+
+---
+
+# Java SpringBoot Demo App
+
+This is a simple Java web app built using Spring Boot and OpenJDK 11.
+
+It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as microservice deployment, auto scaling in Azure and Application Insights monitoring
+
+Features added on top of the standard template:
+- The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
+- The *'Stress'* page will generate CPU load, useful for testing/demoing autoscaling.
+- The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
+- The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
+
+![](https://user-images.githubusercontent.com/14982936/30533171-db17fccc-9c4f-11e7-8862-eb8c148fedea.png)
+### Project https://github.com/benc-uk/java-demoapp  
+### Docker: `docker run -p 8000:8000 bencuk/java-demoapp:latest`
+### CI/CD: https://github.com/benc-uk/java-demoapp/actions
