@@ -11,10 +11,11 @@ Example deployment scenarios
 - Run in Azure Web App for Containers 
 - Run in Azure Container Instance
 
-### Contents
+### List Of Apps
 - [Node.js](#node.js-demo-app)
 - [Vue.js & Go](#vuejs--go-demo-app)
-- [.NET Core](#net-core-asp-web-app)
+- [.NET Core](#net-core-asp-demo-app)
+
 ---
 
 # Node.js Demo App
