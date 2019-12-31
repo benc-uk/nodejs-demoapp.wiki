@@ -1,7 +1,7 @@
 # Contents
 This a set of demo apps, all of which are aimed at for deployment to Azure and Docker containers. These are designed for demos and hands on lab exercises, to be used with Azure and DevOps CI & CD scenarios, where you need "something" to deploy and push through the pipeline.  
 
-The apps are all small, simple standalone web applications but they are designed for ease of deployment, showcasing use of open source in Azure and running within containers, rather than complete rigid examples of a fully functioning architecture. 
+The apps are all small, simple standalone web applications but they are designed for ease of deployment, showcasing use of cloud native deployment scenarios and running as containers, rather than complete examples of a fully functioning architecture. 
 
 Example deployment scenarios
 - Run locally 
@@ -93,11 +93,11 @@ This is a simple Java web app built using Spring Boot and OpenJDK 11.
 
 It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as microservice deployment, auto scaling in Azure and Application Insights monitoring
 
-Features added on top of the standard template:
-- The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
-- The *'Stress'* page will generate CPU load, useful for testing/demoing autoscaling.
-- The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
-- The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
+Features:
+- The *'Info'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
+ - The *'Tools'* page is useful in demos, and has options such a forcing CPU load (for autoscale demos), and error pages for use with App Insights
+ - The *'mBeans'* page is a basic Java mBeans explorer, letting you inspect mBeans registered with the JVM and the properties they are exposing
+- Azure AD integration for user auth and sign-in 
 
 ![](https://user-images.githubusercontent.com/14982936/71443390-87cd0680-2702-11ea-857c-63d34a6e1306.png)
 ### Project https://github.com/benc-uk/java-demoapp  
