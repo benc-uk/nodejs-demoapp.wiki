@@ -50,7 +50,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 
 ---
 
-# .NET Core ASP Demo App
+# .NET Core Demo App
 
 This is a simple .NET Core web app using Razor pages and MVC. It was created from the `dotnet new webapp` template and modified adding Bootstrap v4, Fontawesome and other packages/features.
 
