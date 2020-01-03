@@ -14,7 +14,7 @@ Example deployment scenarios
 ### List Of Apps
 - [Node.js Express](#node.js-demo-app)
 - [Vue.js & Go](#vuejs--go-demo-app)
-- [.NET Core](#net-core-asp-demo-app)
+- [.NET Core](#net-core-demo-app)
 - [Python Flask](#python-flask-demo-app)
 - [Java SpringBoot](#java-springboot-demo-app)
 
