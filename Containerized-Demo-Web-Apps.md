@@ -52,15 +52,17 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 
 # .NET Core ASP Demo App
 
-Based on the standard .NET Core 2.0 template (`dotnet new`), but further modified and jazzed up a little. The app was  updated to use Razor Pages rather than MVC, which fits the simple demo app use case better.
+This is a simple .NET Core web app using Razor pages and MVC. It was created from the `dotnet new webapp` template and modified adding Bootstrap v4, Fontawesome and other packages/features.
 
-Features added on top of the standard template:
-- The *'About'* page displays some system basic information (OS, platform, CPUs, IP address etc) and should detect if the app is running as a container or not. 
-- The *'Stress'* page will generate CPU load, useful for testing/demoing autoscaling.
-- The *'DepCall'* page will let you make a server side HTTP call, useful to demonstrate dependency calls in Application Insights
-- The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
+The app has several basic pages accessed from the top navigation menu, some of which are only lit up when certain configuration variables are set (see 'Optional Features' below):
 
-![](https://user-images.githubusercontent.com/14982936/29657856-e82f4440-88b0-11e7-8575-dbbdf3edede5.png)
+- **'Info'** - Will show system & runtime information, and will also display if the app is running from within a Docker container and Kubernetes.  
+- **'Tools'** - Some tools useful in demos, such a forcing CPU load (for autoscale demos), and error/exception pages for use with App Insights or other monitoring tool.
+- **'Monitoring'** - Displays realtime CPU load and memory working set charts, fetched from an REST API (/api/monitoringdata) and displayed using chart.js
+- **'Weather'** - (Optional) Gets the location of the client page (with HTML5 Geolocation). The resulting location is used to fetch a weather forecast from the [Dark Sky](http://darksky.net) weather API
+- **'User Account'** - (Optional) When configured with Azure AD (application client id and secret) user login button will be enabled, and an user-account details page enabled, which calls the Microsoft Graph API
+
+![](https://user-images.githubusercontent.com/14982936/71717448-0bc47400-2e10-11ea-8bf0-5115d4c8c4a4.png)
 ### Project: https://github.com/benc-uk/dotnet-demoapp  
 ### Docker: `docker run -p 5000:5000 bencuk/dotnet-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/dotnet-demoapp/actions
