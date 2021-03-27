@@ -14,9 +14,9 @@ Example deployment scenarios
 ### List Of Apps
 - [Node.js Express](#node.js-demo-app)
 - [Vue.js & Go](#vuejs--go-demo-app)
-- [.NET Core](#net-core-demo-app)
+- [.NET Core / .NET 5+](#net-core-demo-app)
 - [Python Flask](#python-flask-demo-app)
-- [Java SpringBoot](#java-springboot-demo-app)
+- [Java Spring Boot](#java-springboot-demo-app)
 
 ---
 
@@ -32,7 +32,7 @@ The app has five basic pages accessed from the top navigation menu, three of whi
 
 ![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png)
 ### Project https://github.com/benc-uk/nodejs-demoapp  
-### Docker: `docker run -p 3000:3000 bencuk/nodejs-demoapp:latest`
+### Docker: `docker run --rm -it -p 3000:3000 ghcr.io/benc-uk/nodejs-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
 
 ---
@@ -45,7 +45,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 
 ![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
 ### Project: https://github.com/benc-uk/vuego-demoapp  
-### Docker: `docker run -p 4000:4000 bencuk/vuego-demoapp:latest`
+### Docker: `docker run --rm -p 4000:4000 ghcr.io/benc-uk/vuego-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
 
 ---
@@ -64,7 +64,7 @@ The app has several basic pages accessed from the top navigation menu, some of w
 
 ![](https://user-images.githubusercontent.com/14982936/71717448-0bc47400-2e10-11ea-8bf0-5115d4c8c4a4.png)
 ### Project: https://github.com/benc-uk/dotnet-demoapp  
-### Docker: `docker run -p 5000:5000 bencuk/dotnet-demoapp:latest`
+### Docker: `docker run --rm -p 5000:5000 ghcr.io/benc-uk/dotnet-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/dotnet-demoapp/actions
 
 ---
@@ -84,7 +84,7 @@ Features added on top of the standard template:
 
 ![](https://user-images.githubusercontent.com/14982936/30533171-db17fccc-9c4f-11e7-8862-eb8c148fedea.png)
 ### Project https://github.com/benc-uk/python-demoapp  
-### Docker: `docker run -p 5000:5000 bencuk/python-demoapp:latest`
+### Docker: `docker run --rm -p 5000:5000 ghcr.io/benc-uk/python-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/python-demoapp/actions
 
 ---
@@ -103,5 +103,5 @@ Features:
 
 ![](https://user-images.githubusercontent.com/14982936/71443390-87cd0680-2702-11ea-857c-63d34a6e1306.png)
 ### Project https://github.com/benc-uk/java-demoapp  
-### Docker: `docker run -p 8080:8080 bencuk/java-demoapp:latest`
+### Docker: `docker run --rm -p 8080:8080 ghcr.io/benc-uk/java-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/java-demoapp/actions
