@@ -43,7 +43,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 - The SPA component was created using the Vue CLI and uses [Bootstrap-Vue](https://bootstrap-vue.js.org/) and [Font Awesome](https://fontawesome.com/). In addition [Gauge.js](http://bernii.github.io/gauge.js/) is used for the dials in the monitoring view
 - The Go component is a vanilla Go HTTP server using [gopsutils](https://github.com/shirou/gopsutil) for monitoring metrics, and [Mux](https://github.com/gorilla/mux) for routing
 
-![](https://user-images.githubusercontent.com/14982936/38804618-e1a5c1bc-416a-11e8-9cf3-c64689faf6cb.png)
+![](https://user-images.githubusercontent.com/14982936/112730706-e77c1800-8f2a-11eb-880d-6f2298fd49b3.png)
 ### Project: https://github.com/benc-uk/vuego-demoapp  
 ### Docker: `docker run --rm -p 4000:4000 ghcr.io/benc-uk/vuego-demoapp:latest`
 ### CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
