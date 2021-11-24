@@ -6,15 +6,15 @@ The apps are all small, simple standalone web applications but they are designed
 Example deployment scenarios
 - Run locally 
 - Run as Docker container
-- Run in Kubernetes
+- Run in Kubernetes & AKS
 - Run in Azure App Service
 - Run in Azure Web App for Containers 
-- Run in Azure Container Instance
+- Run in Azure Container Instance & Container Apps
 
 ### List Of Apps
 - [Node.js Express](#node.js-demo-app)
 - [Vue.js & Go](#vuejs--go-demo-app)
-- [.NET Core / .NET 5+](#net-core-demo-app)
+- [.NET](#dotnet-demo-app)
 - [Python Flask](#python-flask-demo-app)
 - [Java Spring Boot](#java-springboot-demo-app)
 
@@ -50,7 +50,7 @@ This is a simple web application with a Go server/backend and a Vue.js SPA (Sing
 
 ---
 
-# .NET Core Demo App
+# .NET Demo App
 
 This is a simple .NET Core web app using Razor pages and MVC. It was created from the `dotnet new webapp` template and modified adding Bootstrap v4, Fontawesome and other packages/features.
 
