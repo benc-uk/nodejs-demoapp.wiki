@@ -20,7 +20,8 @@ Example deployment scenarios
 
 ---
 
-# Node.js Demo App - https://github.com/benc-uk/nodejs-demoapp 
+# Node.js Demo App
+## https://github.com/benc-uk/nodejs-demoapp 
 
 This is a simple Node.js web app using the Express framework and EJS templates. It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as auto scaling in Azure, Application Insights monitoring and use of Azure AD for authentication
 
