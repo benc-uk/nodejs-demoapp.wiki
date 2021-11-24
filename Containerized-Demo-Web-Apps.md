@@ -36,7 +36,8 @@ The app has five basic pages accessed from the top navigation menu, three of whi
 
 ---
 
-# Vue.js & Go Demo App - https://github.com/benc-uk/vuego-demoapp  
+# Vue.js & Go Demo App
+## https://github.com/benc-uk/vuego-demoapp  
 
 This is a simple web application with a Go server/backend and a Vue.js SPA (Single Page Application) frontend.
 
@@ -56,6 +57,7 @@ Features:
 ---
 
 # .NET Demo App
+## https://github.com/benc-uk/dotnet-demoapp
 
 This is a simple .NET web app using the new minimal hosting model, and Razor pages. It was created from the 'dotnet new webapp' template and modified adding custom APIs, Bootstrap v5, Microsoft Identity and other packages/features.
 
@@ -68,13 +70,11 @@ The app has several basic pages accessed from the top navigation menu, some of w
 - **'User Account'** - (Optional) When configured with Azure AD (application client id and secret) user login button will be enabled, and an user-account details page enabled, which calls the Microsoft Graph API
 
 ![](https://user-images.githubusercontent.com/14982936/71717448-0bc47400-2e10-11ea-8bf0-5115d4c8c4a4.png)
-### Project: https://github.com/benc-uk/dotnet-demoapp  
-### Docker: `docker run --rm -p 5000:5000 ghcr.io/benc-uk/dotnet-demoapp:latest`
-### CI/CD: https://github.com/benc-uk/dotnet-demoapp/actions
 
 ---
 
 # Python Flask Demo App
+##  https://github.com/benc-uk/python-demoapp  
 
 This is a simple Python Flask web application designed for demos, to be used with Azure and DevOps scenarios. The app provides system information and a realtime monitoring screen with dials showing CPU, memory, IO and process information.
 
@@ -88,13 +88,11 @@ Features added on top of the standard template:
 - The App Insights SDK has been included, so if configured with an instrumentation key, monitoring data can be gathered and sent to Application Insights
 
 ![](https://user-images.githubusercontent.com/14982936/30533171-db17fccc-9c4f-11e7-8862-eb8c148fedea.png)
-### Project https://github.com/benc-uk/python-demoapp  
-### Docker: `docker run --rm -p 5000:5000 ghcr.io/benc-uk/python-demoapp:latest`
-### CI/CD: https://github.com/benc-uk/python-demoapp/actions
 
 ---
 
 # Java SpringBoot Demo App
+## https://github.com/benc-uk/java-demoapp  
 
 This is a simple Java web app built using Spring Boot and OpenJDK 11.
 
@@ -107,6 +105,3 @@ Features:
 - Azure AD integration for user auth and sign-in 
 
 ![](https://user-images.githubusercontent.com/14982936/71443390-87cd0680-2702-11ea-857c-63d34a6e1306.png)
-### Project https://github.com/benc-uk/java-demoapp  
-### Docker: `docker run --rm -p 8080:8080 ghcr.io/benc-uk/java-demoapp:latest`
-### CI/CD: https://github.com/benc-uk/java-demoapp/actions
