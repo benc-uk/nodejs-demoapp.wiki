@@ -20,7 +20,8 @@ Example deployment scenarios
 
 ---
 
-# Node.js Demo App
+# Node.js Demo App - https://github.com/benc-uk/nodejs-demoapp 
+
 This is a simple Node.js web app using the Express framework and EJS templates. It has been designed with cloud demos & containers in mind, to demonstrate capabilities such as auto scaling in Azure, Application Insights monitoring and use of Azure AD for authentication
 
 The app has five basic pages accessed from the top navigation menu, three of which are only lit up when certain configuration variables are set (see 'Optional Features' below):
@@ -31,22 +32,17 @@ The app has five basic pages accessed from the top navigation menu, three of whi
  - **LOGIN** - When configured with details of an app registered in Azure AD  (id and secret) user login button will be enabled.
 
 ![](https://user-images.githubusercontent.com/14982936/55620043-dfe96480-5791-11e9-9746-3b42a3a41e5f.png)
-### Project https://github.com/benc-uk/nodejs-demoapp  
-### Docker: `docker run --rm -it -p 3000:3000 ghcr.io/benc-uk/nodejs-demoapp:latest`
-### CI/CD: https://github.com/benc-uk/nodejs-demoapp/actions
 
 ---
 
-# Vue.js & Go Demo App
+# Vue.js & Go Demo App - https://github.com/benc-uk/vuego-demoapp  
+
 This is a simple web application with a Go server/backend and a Vue.js SPA (Single Page Application) frontend. Designed for running in Azure & containers for demos. 
 
 - The SPA component was created using the Vue CLI and uses [Bootstrap-Vue](https://bootstrap-vue.js.org/) and [Font Awesome](https://fontawesome.com/). In addition [Gauge.js](http://bernii.github.io/gauge.js/) is used for the dials in the monitoring view
 - The Go component is a vanilla Go HTTP server using [gopsutils](https://github.com/shirou/gopsutil) for monitoring metrics, and [Mux](https://github.com/gorilla/mux) for routing
 
 ![](https://user-images.githubusercontent.com/14982936/112730706-e77c1800-8f2a-11eb-880d-6f2298fd49b3.png)
-### Project: https://github.com/benc-uk/vuego-demoapp  
-### Docker: `docker run --rm -p 4000:4000 ghcr.io/benc-uk/vuego-demoapp:latest`
-### CI/CD: https://github.com/benc-uk/vuego-demoapp/actions
 
 ---
 
